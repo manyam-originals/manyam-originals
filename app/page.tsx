@@ -17,7 +17,7 @@ export default function ManyamStore() {
   const [cart, setCart] = useState<CartItem[]>([]);
   const [isCartOpen, setIsCartOpen] = useState(false);
 
-  const categories = ["All", "Honey", "Cashews", "Spices", "Millets"];
+  const categories = ["All", "Honey", "Cashews", "Spices", "Millets", "Wellness"];
   const filteredProducts =
     selectedCategory === "All"
       ? PRODUCTS
@@ -150,6 +150,11 @@ export default function ManyamStore() {
                     <p className="text-sm text-stone-600 leading-relaxed">
                       {product.description}
                     </p>
+                    {product.villageStory && (
+                      <p className="text-xs text-emerald-950 bg-emerald-50/80 border border-emerald-200/70 rounded-xl p-2.5 leading-relaxed mt-2">
+                        <strong>Village Harvest Note:</strong> {product.villageStory}
+                      </p>
+                    )}
                   </div>
                 </div>
 
