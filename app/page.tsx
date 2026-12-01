@@ -213,6 +213,78 @@ export default function ManyamStore() {
         onUpdateQuantity={updateQuantity}
         onClearCart={() => setCart([])}
       />
+            <footer className="bg-emerald-950 text-emerald-100 border-t border-emerald-900 mt-16">
+        <div className="max-w-5xl mx-auto px-4 py-12 grid grid-cols-1 md:grid-cols-3 gap-8 text-sm">
+          <div className="space-y-3">
+            <h3 className="text-lg font-bold text-amber-300">Manyam Originals</h3>
+            <p className="text-xs text-emerald-200 leading-relaxed">
+              Direct tribal harvest from the Eastern Ghats &amp; Manyam Hills. 100% pure,
+              unprocessed wild honey, hill cashews, forest spices, millets, and botanicals.
+            </p>
+            <div className="pt-2 space-y-1 text-xs text-amber-200/95 font-medium">
+              <p>Registered Entity: Manyam Hills Originals</p>
+              <p>GSTIN: 36APAPM2974GIZU</p>
+              <p>FSSAI License: Applied</p>
+            </div>
+          </div>
+
+          <div className="space-y-2.5">
+            <h4 className="font-bold text-amber-300 uppercase tracking-wider text-xs">
+              Shipping &amp; Purity Guarantee
+            </h4>
+            <ul className="space-y-1.5 text-xs text-emerald-200 leading-relaxed">
+              <li>
+                • <strong>Fresh Dispatch:</strong> Packed &amp; shipped within 24–48 hours of order.
+              </li>
+              <li>
+                • <strong>Delivery Timeline:</strong> 2–4 days across Telangana &amp; AP; 4–6 days pan-India.
+              </li>
+              <li>
+                • <strong>100% Purity &amp; Transit Guarantee:</strong> Free replacement or full refund for any transit damage or quality issue reported within 48 hours of delivery.
+              </li>
+              <li>
+                • <strong>Privacy:</strong> Customer address and phone details are used strictly for order fulfillment.
+              </li>
+            </ul>
+          </div>
+
+          <div className="space-y-2.5">
+            <h4 className="font-bold text-amber-300 uppercase tracking-wider text-xs">
+              Origin &amp; Customer Support
+            </h4>
+            <p className="text-xs text-emerald-200 leading-relaxed">
+              <strong>Harvest Belt:</strong> Parvathipuram Manyam, Rampachodavaram &amp; Araku Hills
+            </p>
+            <p className="text-xs text-emerald-200">
+              <strong>Registered Office:</strong> Medchal, Secunderabad, Telangana
+            </p>
+            <p className="text-xs text-emerald-200">
+              <strong>Email:</strong>{" "}
+              <a
+                href="mailto:customercare@manyamoriginals.in"
+                className="underline hover:text-amber-300"
+              >
+                customercare@manyamoriginals.in
+              </a>
+            </p>
+            <p className="text-xs text-emerald-200">
+              <strong>Phone / WhatsApp:</strong>{" "}
+              <a
+                href={`https://wa.me/917093181723`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline hover:text-amber-300"
+              >
+                +91-7093181723
+              </a>
+            </p>
+          </div>
+        </div>
+
+        <div className="border-t border-emerald-900/80 py-4 px-4 text-center text-xs text-emerald-300/80">
+          © {new Date().getFullYear()} Manyam Hills Originals • All Rights Reserved
+        </div>
+      </footer>
     </div>
   );
 }
