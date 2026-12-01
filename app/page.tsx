@@ -282,7 +282,7 @@ export default function ManyamStore() {
         </div>
 
         <div className="border-t border-emerald-900/80 py-4 px-4 text-center text-xs text-emerald-300/80">
-          © {new Date().getFullYear()} Manyam Hills Originals • All Rights Reserved
+         © 2026 Manyam Hills Originals • All Rights Reserved
         </div>
       </footer>
     </div>
